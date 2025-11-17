@@ -18,7 +18,7 @@ object ApiClient {
             .build()
 
         val builder = Retrofit.Builder()
-            .baseUrl("http://172.22.118.108:3000/")
+            .baseUrl("https://example.afif.dev/")
             .addConverterFactory(
             GsonConverterFactory.create())
             .client(mOkHttpClient)
